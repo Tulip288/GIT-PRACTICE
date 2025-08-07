@@ -1,0 +1,1 @@
+ptint("kyu nahi ho rahi padhai")
